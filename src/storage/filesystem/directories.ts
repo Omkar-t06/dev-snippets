@@ -11,3 +11,6 @@ export const EXPORTS_DIR =
 
 export const TEMPLATES_DIR =
     `${DEVVAULT_DIR}templates/`;
+
+export const DOWNLOADS_DIR =
+    `${DEVVAULT_DIR}downloads/`;
